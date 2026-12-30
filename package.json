@@ -23,7 +23,7 @@
     "expo-permissions": "~8.1.0",
     "expo-print": "~8.1.0",
     "expo-sharing": "~8.1.0",
-    "firebase": "^12.8.0",
+    "firebase": "^13.5.1",
     "moment": "^2.31.0",
     "react": "~16.9.0",
     "react-dom": "~16.9.0",
